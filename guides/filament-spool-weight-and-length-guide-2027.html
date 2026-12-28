@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filament Spool Yield Guide 2027: Parts Per Roll, Waste &amp; Bulk Math | MakerWise Hub</title>
+<meta name="description" content="Calculate exactly how many 3D printed parts you get per 1kg filament spool after support, brim, and purge waste, plus exact material cost per unit.">
+<link rel="canonical" href="https://makerwisehub.com/guides/filament-spool-weight-and-length-guide-2027.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MakerWise Hub">
+<meta property="og:title" content="Filament Spool Yield Guide 2027: Parts Per Roll, Waste &amp; Bulk Math | MakerWise Hub">
+<meta property="og:description" content="Calculate exactly how many 3D printed parts you get per 1kg filament spool after support, brim, and purge waste, plus exact material cost per unit.">
+<meta property="og:url" content="https://makerwisehub.com/guides/filament-spool-weight-and-length-guide-2027.html">
+<meta property="og:image" content="https://makerwisehub.com/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Filament Spool Yield Guide 2027: Parts Per Roll, Waste &amp; Bulk Math | MakerWise Hub">
+<meta name="twitter:description" content="Calculate exactly how many 3D printed parts you get per 1kg filament spool after support, brim, and purge waste, plus exact material cost per unit.">
+<meta name="twitter:image" content="https://makerwisehub.com/assets/img/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/makerwise-v1.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SFD4E3WR6F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SFD4E3WR6F');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Filament Spool Yield Guide 2027: Parts Per Roll, Waste & Bulk Math", "description": "Calculate exactly how many 3D printed parts you get per 1kg filament spool after support, brim, and purge waste, plus exact material cost per unit.", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Organization", "name": "MakerWise Hub Editorial Team"}, "publisher": {"@type": "Organization", "name": "MakerWise Hub", "url": "https://makerwisehub.com"}, "mainEntityOfPage": "https://makerwisehub.com/guides/filament-spool-weight-and-length-guide-2027.html", "image": "https://makerwisehub.com/assets/img/og-cover.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://makerwisehub.com/"}, {"@type": "ListItem", "position": 2, "name": "2027 Guides", "item": "https://makerwisehub.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Filament Spool Yield Guide 2027: Parts Per Roll, Waste & Bulk Math", "item": "https://makerwisehub.com/guides/filament-spool-weight-and-length-guide-2027.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many grams are in a standard 3D printer filament spool?", "acceptedAnswer": {"@type": "Answer", "text": "A standard spool holds 1,000 grams (1 kilogram) of net filament, not counting the weight of the empty plastic or cardboard reel."}}, {"@type": "Question", "name": "How many meters of filament are on a 1kg PLA spool?", "acceptedAnswer": {"@type": "Answer", "text": "A 1kg roll of 1.75mm PLA contains roughly 330 meters (about 1,080 feet) of filament."}}, {"@type": "Question", "name": "How much waste percentage should I budget per spool?", "acceptedAnswer": {"@type": "Answer", "text": "Budget 10% to 15% for standard single-color prints (supports, brims, purge lines) and 25%+ for heavy multicolor prints."}}, {"@type": "Question", "name": "How do I know how much filament is left on a used spool?", "acceptedAnswer": {"@type": "Answer", "text": "Weigh the partial spool on a digital kitchen scale and subtract the brand's empty spool tare weight (typically 150g to 240g)."}}, {"@type": "Question", "name": "Is buying filament in bulk worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Buying 10kg+ bundles typically drops PLA/PETG cost from $22/kg down to $13-$15/kg, saving 30% to 40% on material costs."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="/" class="brand">
+      <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg></span>
+      MakerWise Hub
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/tools/">All 16 Calculators</a></li>
+      <li><a href="/guides/" class="active">2027 Guides</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main class="section">
+  <div class="container prose">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">2027 Guides</a> / <span>3D Printing</span></nav>
+    <span class="eyebrow">3D Printing &middot; Updated for 2027 &middot; 5 min read</span>
+    <h1>Filament Spool Yield Guide 2027: Parts Per Roll, Waste &amp; Bulk Math</h1>
+    <p class="lead" style="margin-bottom:24px;">Knowing how many finished products come out of a single 1kg filament roll stops you from running out of color mid-order and makes bulk quoting effortless. Because supports, skirts, purge lines, and occasional scraps eat 8% to 20% of every roll, dividing 1,000 grams by your finished part weight always overestimates your real yield.</p>
+
+    <div class="guide-cta">
+      <div>
+        <strong style="display:block;font-size:16px;">Calculate Your Own Job Quote Instantly</strong>
+        <span style="font-size:14px;color:var(--ink-muted);">Plug in your exact materials, hours, and markup in our free Filament Spool Estimator.</span>
+      </div>
+      <a class="btn btn-primary" href="/tools/filament-spool-estimator.html">Open Filament Spool Estimator &rarr;</a>
+    </div>
+
+    <div class="info-box">
+      <h2 style="margin-top:0;">Key Takeaways</h2>
+      <ul style="margin-bottom:0;"><li>A standard 1kg (1,000g) roll of 1.75mm PLA contains roughly 330 meters of filament, while PETG is slightly denser (~315m) and ABS is lighter (~390m).</li><li>Always add 10% to 15% waste (supports, brims, prime lines, and tail ends) to your raw part weight when calculating parts per spool.</li><li>Switching from single $22 retail spools to 10kg bulk packs ($13 to $15/kg) drops your material cost per part by 30% to 40% instantly.</li><li>Weigh your empty spools once and write the tare weight on a chart so you always know exact remaining grams on partial rolls.</li></ul>
+    </div>
+
+    <h2>2027 Standard 1kg (1,000g) Spool Yield &amp; Density Reference</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Material (1.75mm)</th><th>Approx Length / 1kg</th><th>2027 Retail $/kg</th><th>2027 Bulk (10kg+) $/kg</th></tr></thead>
+        <tbody><tr><td>Standard PLA / PLA+</td><td>~330 meters</td><td>$18 to $24</td><td>$12 to $16</td></tr><tr><td>PETG</td><td>~315 meters</td><td>$18 to $25</td><td>$13 to $17</td></tr><tr><td>ABS / ASA</td><td>~380 to 400 meters</td><td>$22 to $30</td><td>$16 to $21</td></tr><tr><td>TPU (95A Flexible)</td><td>~330 meters</td><td>$24 to $34</td><td>$18 to $24</td></tr></tbody>
+      </table>
+    </div>
+
+    <h2>Why You Never Actually Get 1,000 Grams of Finished Parts</h2><p>Even if a finished planter weighs 65 grams on your kitchen scale, printing it requires a purge line, a brim or tree supports, and maybe one failed print every ten tries. Add 12% waste and each finished planter actually consumes 72.8 grams from the roll.</p><p>Divide 1,000 grams by 72.8 grams = 13 full parts per spool (with 53 grams left over as a short tail). If you quoted a 100-unit wholesale order assuming 15 parts per roll (7 rolls), you would run out of matching color at unit 91 and risk a visible shade mismatch on the last 9 units!</p><ul><li>Always round parts-per-spool DOWN to the nearest whole unit when ordering filament for client jobs.</li><li>Order 1 extra roll from the exact same dye lot on any client job over 50 units.</li><li>Use leftover 50g to 120g spool tails for small keychains, cable clips, or automatic filament-runout continuation.</li></ul><h2>How Infill and Wall Loops Cut Filament Usage Without Losing Strength</h2><p>Most beginners print decorative items at 25% to 40% grid infill, wasting huge amounts of plastic and print time. For strength, wall loops (perimeters) matter far more than dense infill. Dropping infill from 30% to 12% gyroid while keeping 3 wall loops typically cuts filament weight by 20% to 30% AND makes the part stronger.</p><p>On a 500-unit order, shaving just 12 grams per part saves 6 full kilograms of filament ($100 to $140 pure profit saved) plus 40+ hours of printer time.</p><ul><li>Use 10% to 15% gyroid or cubic infill for decorative models and 3 to 4 wall loops for functional brackets.</li><li>Test lightning infill on hollow display busts and vases to cut filament use by up to 45%.</li><li>Run a quick strength test on one sample before locking slicer settings for a bulk run.</li></ul><h2>Tracking Partial Spools with a $10 Digital Scale</h2><p>Guessing whether a half-used spool has enough filament left for a 180g overnight print leads to mid-night runouts. Keep a cheap digital kitchen scale right next to your printer shelf. Weigh an empty spool from each brand you buy (usually 180g to 240g for plastic, 140g to 170g for cardboard) and tape that tare weight list to the wall.</p><p>Before starting a big job, drop the partial spool on the scale, subtract the empty spool weight, and you know your remaining filament down to the exact gram in 3 seconds.</p><ul><li>Write the empty tare weight of every brand you use on a sticky note above your scale.</li><li>Enable automatic spool-refill (AMS/runout sensor) to consume every last gram of partial rolls with zero waste.</li><li>Store open PETG and TPU rolls in sealed cereal containers with silica desiccant so moisture never ruins a spool.</li></ul><h2>When to Switch to 3kg or 5kg Mega Spools</h2><p>If you burn through more than 10 rolls a month of black, white, or matte gray PLA, switching to 3kg or 5kg spools (using a simple bearing spool roller) cuts your plastic cost per kilogram by 20% to 30% and slashes spool-change interruptions by 75%.</p><ul><li>Buy 3kg or 5kg spools strictly for your top 2 highest-volume base colors.</li><li>Check shipping fees on bulk filament; many suppliers offer free shipping over 10kg.</li><li>Always recalculate your per-part material cost whenever you negotiate a lower bulk filament price.</li></ul>
+
+    <h2>Real Worked Examples</h2>
+    <div class="info-box"><h3 style="margin-top:0;">Example 1: 65g Part on a $22 1kg Spool (12% Waste)</h3><p style="margin:0;">Effective filament per part is 65g x 1.12 = 72.8g. A 1,000g spool yields Floor(1000 / 72.8) = 13 full parts with 53g left over. True filament cost is $22 / 13 = $1.69 per finished part.</p></div><div class="info-box"><h3 style="margin-top:0;">Example 2: Same 65g Part Bought in 10kg Bulk at $14/kg</h3><p style="margin:0;">At $14/kg bulk pricing, the exact same 13 parts per spool cost only $1.08 per part, saving $0.61 per unit ($610 extra profit per 1,000 parts sold).</p></div>
+
+    <h2>5 Common Pricing Mistakes to Avoid</h2>
+    <ol><li>Dividing 1,000g by finished part weight while ignoring supports, brims, and purge lines.</li><li>Ordering the exact minimum number of rolls for a client job and running short on matching dye-lot color.</li><li>Using 35%+ infill on decorative prints and wasting 30% of every spool.</li><li>Throwing away 80g spool tails instead of batching small add-ons or using runout auto-switch.</li><li>Leaving PETG or TPU spools out in humid air until they string and bubble.</li></ol>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list"><details class="faq-item"><summary>How many grams are in a standard 3D printer filament spool?</summary><p>A standard spool holds 1,000 grams (1 kilogram) of net filament, not counting the weight of the empty plastic or cardboard reel.</p></details><details class="faq-item"><summary>How many meters of filament are on a 1kg PLA spool?</summary><p>A 1kg roll of 1.75mm PLA contains roughly 330 meters (about 1,080 feet) of filament.</p></details><details class="faq-item"><summary>How much waste percentage should I budget per spool?</summary><p>Budget 10% to 15% for standard single-color prints (supports, brims, purge lines) and 25%+ for heavy multicolor prints.</p></details><details class="faq-item"><summary>How do I know how much filament is left on a used spool?</summary><p>Weigh the partial spool on a digital kitchen scale and subtract the brand&#x27;s empty spool tare weight (typically 150g to 240g).</p></details><details class="faq-item"><summary>Is buying filament in bulk worth it?</summary><p>Yes. Buying 10kg+ bundles typically drops PLA/PETG cost from $22/kg down to $13-$15/kg, saving 30% to 40% on material costs.</p></details></div>
+
+    <div class="guide-cta">
+      <div>
+        <strong style="display:block;font-size:16px;">Ready to Quote Your Next Job?</strong>
+        <span style="font-size:14px;color:var(--ink-muted);">Run your real numbers with the Filament Spool Estimator.</span>
+      </div>
+      <a class="btn btn-primary" href="/tools/filament-spool-estimator.html">Launch Calculator &rarr;</a>
+    </div>
+
+    <h2>More 2027 Pricing Guides</h2>
+    <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));"><a class="card" href="/guides/laser-engraving-job-pricing-guide-2027.html"><span class="card-cat">Laser &amp; CNC</span><h3>Laser Engraving Job Pricing Guide 2027: Machine Rate, Setup &amp; Bulk Tiers</h3><p>Price diode, CO2, and fiber laser engraving jobs profitably in 2027 using hourly machine rates, artwork setup fees, blank costs, and bulk discounts.</p><span class="card-link">Read Guide &rarr;</span></a><a class="card" href="/guides/cnc-router-hourly-rate-quote-guide-2027.html"><span class="card-cat">Laser &amp; CNC</span><h3>CNC Router Job Quote Guide 2027: Shop Rate, Bit Wear &amp; Finishing Math</h3><p>Price CNC woodworking and sign-making jobs accurately in 2027 by factoring lumber, carbide bit wear, CNC machine rate, and hand-finishing labor.</p><span class="card-link">Read Guide &rarr;</span></a></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px;">MakerWise Hub</div>
+        <p style="font-size:14px;color:var(--ink-muted);margin:0;">Plain-English 2027 job-pricing calculators and profit guides for 3D print shops, laser/CNC makers, home bakeries, craft brands, and local service pros.</p>
+      </div>
+      <div>
+        <div class="footer-title">Top Calculators</div>
+        <ul class="footer-links">
+          <li><a href="/tools/3d-print-cost-calculator.html">3D Print Cost Calculator</a></li>
+          <li><a href="/tools/laser-engraving-pricing.html">Laser Engraving Pricing</a></li>
+          <li><a href="/tools/candle-batch-cost.html">Candle Batch Cost</a></li>
+          <li><a href="/tools/pressure-washing-quote.html">Pressure Washing Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Popular Guides</div>
+        <ul class="footer-links">
+          <li><a href="/guides/3d-printing-cost-and-pricing-guide-2027.html">3D Printing Pricing 2027</a></li>
+          <li><a href="/guides/laser-engraving-job-pricing-guide-2027.html">Laser Job Pricing Guide</a></li>
+          <li><a href="/guides/cottage-bakery-cake-pricing-guide-2027.html">Home Bakery Cake Pricing</a></li>
+          <li><a href="/guides/vending-machine-profit-and-roi-guide-2027.html">Vending Machine ROI</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Site Info</div>
+        <ul class="footer-links">
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2027 MakerWise Hub. Independent job-pricing &amp; profit estimators.</span>
+      <span>100% browser-based calculators. Always verify local taxes, insurance &amp; supplier quotes.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/makerwise-v1.js"></script>
+</body>
+</html>
